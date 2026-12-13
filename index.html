@@ -3,139 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Chenguang Yang is a Ph.D. researcher in Applied Statistics working on graph deep learning, spatio-temporal prediction, multimodal learning, and large language models.">
+  <meta name="description" content="Chenguang Yang is a Ph.D. researcher in Applied Statistics working on graph deep learning, topology-aware learning, spatio-temporal prediction, multimodal learning, and large language models.">
   <meta name="author" content="Chenguang Yang">
-  <title>Chenguang Yang | Research Portfolio</title>
+  <meta name="theme-color" content="#080a0f">
+  <title>Chenguang Yang · Topology, Time &amp; Intelligence</title>
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav-wrap" aria-label="Main navigation">
-      <a class="site-name" href="#about">Chenguang Yang</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#publications">Publications</a>
-        <a href="#presentation">Presentation</a>
-        <a href="#service">Service</a>
-        <a href="Chenguang_Yang_CV.pdf" download>CV</a>
+      <a class="site-name" href="#top" aria-label="Chenguang Yang, back to top"><span class="status-dot" aria-hidden="true"></span><span>Chenguang Yang</span></a>
+      <div class="nav-links" id="site-nav"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#journey">Journey</a></div>
+      <div class="nav-actions">
+        <a class="contact-button" href="mailto:cyang314@ucr.edu"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6"/></svg>Contact</a>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch theme"><svg class="sun-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg><svg class="moon-icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 15.2A8 8 0 0 1 8.8 4 8.2 8.2 0 1 0 20 15.2z"/></svg></button>
       </div>
     </nav>
   </header>
 
-  <main class="page-layout">
-    <aside class="sidebar">
-      <div class="avatar" aria-hidden="true">CY</div>
-      <h1>Chenguang Yang</h1>
-      <p class="role">Ph.D. Student in Applied Statistics</p>
-      <p class="institution">University of California, Riverside</p>
-      <ul class="profile-links">
-        <li>Riverside, CA</li>
-        <li><a href="mailto:cyang314@ucr.edu">Email</a></li>
-        <li><a href="Chenguang_Yang_CV.pdf" download>Curriculum Vitae</a></li>
-      </ul>
-      <div class="education-summary">
-        <h2>Education</h2>
-        <p><strong>Ph.D., Applied Statistics</strong><br>UC Riverside, 2024–Present</p>
-        <p><strong>M.S., Computer Engineering</strong><br>Syracuse University, 2021</p>
-        <p><strong>B.Eng., Electronic Science</strong><br>South China Agricultural University, 2018</p>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-name">
+      <div class="hero-copy">
+        <p class="eyebrow">University of California, Riverside</p>
+        <h1 id="hero-name">Chenguang Yang</h1>
+        <p class="hero-role">Ph.D. Student in Applied Statistics</p>
+        <p class="bio">I study how <strong>graph structure and topology</strong> can help machine learning models predict events across space and time. My work spans wildfire forecasting, patient modeling, and fraud detection.</p>
+        <div id="contact"><a href="mailto:cyang314@ucr.edu">cyang314@ucr.edu</a><span>Riverside, CA</span></div>
+        <ul class="profiles" aria-label="Academic and social profiles">
+          <li><a href="https://www.linkedin.com/in/chenguang-yang-732a55190/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="https://scholar.google.com/citations?user=595FI74AAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+          <li><a href="https://x.com/ChenguangYang4" target="_blank" rel="noopener noreferrer" aria-label="X @ChenguangYang4">X</a></li>
+        </ul>
       </div>
-    </aside>
+      <img class="portrait" src="Personal_photo.jpg" width="1762" height="2476" alt="Chenguang Yang">
+    </section>
 
-    <div class="content">
-      <section id="about">
-        <h2>About me</h2>
-        <p>I am a Ph.D. student in Applied Statistics at the University of California, Riverside. My research focuses on machine learning for structured and dynamic data, with particular interests in graph deep learning, multimodal learning, large language models, transfer learning, and spatio-temporal prediction.</p>
-        <p>I develop learning methods that incorporate geometric and topological structure and apply them to problems in healthcare, urban dynamics, financial security, and knowledge-driven intelligent systems.</p>
-      </section>
+    <section class="section-shell" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><h2 id="research-title">Research directions</h2></div></div>
+      <div class="research-map reveal">
+        <article class="direction direction-violet"><h3>Graph &amp; topology</h3><p>Graph neural networks, graph pre-training, discrete Morse theory, and topology-aware representation learning.</p></article>
+        <article class="direction direction-cyan"><h3>Temporal systems</h3><p>Temporal point processes, diffusion models, and spatio-temporal event representation and prediction.</p></article>
+        <article class="direction direction-lime"><h3>Multimodal learning</h3><p>Cross-domain and transfer learning for healthcare, digital finance, wildfire, and smoke prediction.</p></article>
+        <article class="direction direction-orange"><h3>Language models</h3><p>Efficient LLMs, model compression, knowledge graphs, and structure-aware reasoning systems.</p></article>
+      </div>
+    </section>
 
-      <section id="research">
-        <h2>Research interests</h2>
-        <ul class="research-list">
-          <li><strong>Graph and topological learning:</strong> graph neural networks, graph pre-training, and topology-aware representation learning.</li>
-          <li><strong>Temporal modeling:</strong> temporal point processes, diffusion models, and spatio-temporal event prediction.</li>
-          <li><strong>Multimodal and transfer learning:</strong> cross-domain learning for healthcare and financial applications.</li>
-          <li><strong>Large language models:</strong> efficient LLMs, model compression, and knowledge graph-augmented systems.</li>
-        </ul>
-      </section>
+    <section class="section-shell" id="publications" aria-labelledby="publications-title">
+      <div class="section-heading"><div><h2 id="publications-title">Selected work</h2></div></div>
+      <div class="featured-grid">
+        <article class="paper-card featured-paper reveal" data-tags="topology temporal"><div class="paper-content"><div class="paper-kicker"><span>NeurIPS 2026</span><span>Accepted</span></div><h3>MCM-DM: Towards Better Spatio-Temporal Event Representation Learning via Discrete Morse Theory</h3><p class="authors">Yuanheng Zhang, Jennifer Rozenblit, <strong>Chenguang Yang</strong>, Jaidev Goel, Yulia Gel, and Yuzhou Chen</p><div class="paper-tags"><span>Discrete Morse</span><span>Spatio-temporal</span></div></div></article>
+        <article class="paper-card featured-paper reveal" data-tags="topology llm graph"><div class="paper-content"><div class="paper-kicker"><span>IEEE BigData 2026</span><span>Accepted</span></div><h3>Exploring Graph Granularity with LLMs: Can LLMs Improve Graph Quality Using Topological Data Analysis?</h3><p class="authors"><strong>Chenguang Yang</strong>, Ethan Chan, Hank Sha, Steven Vu, Leonardo Guzman, Hao Li, Yulia Gel, Hao Jiang, and Yuzhou Chen</p><div class="paper-tags"><span>LLMs</span><span>Graph quality</span><span>TDA</span></div></div></article>
+        <article class="paper-card compact-paper reveal" data-tags="topology graph"><div class="paper-kicker"><span>IEEE BigData 2026</span><span>MLBD</span></div><h3>TANGO-PDE: Topology-Aware Graph Neural Operator for One-Dimensional Partial Differential Equations</h3><p class="authors"><strong>Chenguang Yang</strong>, Yiwei Wang, Shujie Ma, and Yuzhou Chen</p><div class="paper-tags"><span>Neural operators</span><span>PDEs</span></div></article>
+        <article class="paper-card compact-paper reveal" data-tags="multimodal healthcare"><div class="paper-kicker"><span>IEEE BigData 2026</span><span>Healthcare Data</span></div><h3>Reliable Multimodal Learning for Longitudinal Patient Modeling</h3><p class="authors">Xinyue Wang, <strong>Chenguang Yang</strong>, Huanmei Wu, Thomas L. Martin, Yulia R. Gel, and Yuzhou Chen</p><div class="paper-tags"><span>Multimodal</span><span>Healthcare</span></div></article>
+      </div>
 
-      <section id="publications">
-        <h2>Publications</h2>
-        <div class="publication-year">
-          <h3>2026</h3>
-          <ol>
-            <li>Yuanheng Zhang, Jennifer Rozenblit, Chenguang Yang, Jaidev Goel, Yulia Gel, and Yuzhou Chen. <span class="paper-title">MCM-DM: Towards Better Spatio-Temporal Event Representation Learning via Discrete Morse Theory.</span> <em>Advances in Neural Information Processing Systems (NeurIPS)</em>. Accepted.</li>
-            <li>Chenguang Yang, Ethan Chan, Hank Sha, Steven Vu, Leonardo Guzman, Hao Li, Yulia Gel, Hao Jiang, and Yuzhou Chen. <span class="paper-title">Exploring Graph Granularity with LLMs: Can LLMs Improve Graph Quality Using Topological Data Analysis?</span> <em>11th IEEE Special Session on Machine Learning on Big Data (MLBD), IEEE International Conference on Big Data</em>. Accepted.</li>
-            <li>Chenguang Yang, Yiwei Wang, Shujie Ma, and Yuzhou Chen. <span class="paper-title">TANGO-PDE: Topology-Aware Graph Neural Operator for One-Dimensional Partial Differential Equations.</span> <em>11th IEEE Special Session on Machine Learning on Big Data (MLBD), IEEE International Conference on Big Data</em>. Accepted.</li>
-            <li>Xinyue Wang, Chenguang Yang, Huanmei Wu, Thomas L. Martin, Yulia R. Gel, and Yuzhou Chen. <span class="paper-title">Reliable Multimodal Learning for Longitudinal Patient Modeling.</span> <em>9th Special Session on Healthcare Data, IEEE International Conference on Big Data</em>. Accepted.</li>
-            <li>Nathalia Andrade, Jaidev Goel, Rong Xie, Chenguang Yang, Yuzhou Chen, and Yulia R. Gel. <span class="paper-title">Veridical Data Science for Trustworthy Dental AI.</span> <em>IEEE International Conference on Big Data</em>. Accepted.</li>
-            <li>Jaidev Goel, Poorvesh Dongre, Rong Xie, Chenguang Yang, Yuzhou Chen, Dmitriy Morozov, Xiaoli Gao, and Yulia Gel. <span class="paper-title">TopoAlign: Topological Cross-Modal Alignment in Projector-Based Multimodal LLMs via Zigzag Persistence.</span> <em>IEEE International Conference on Big Data</em>. Accepted.</li>
-            <li>Yuanheng Zhang, Chenguang Yang, Nicholas LaHaye, Huikyo Lee, Yulia R. Gel, and Yuzhou Chen. <span class="paper-title">Uncertainty-Aware Multi-modality Spatio-temporal Wildfire and Smoke Prediction.</span> <em>34th ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (ACM SIGSPATIAL)</em>. Accepted Short Paper.</li>
-            <li>Peixin Liang, Chenguang Yang, Yuzhou He, Rong Pan, and Yuzhou Chen. <span class="paper-title">Topology-Guided Graph Pre-training and Prompt Learning on Directed Graphs.</span> <em>Transactions on Machine Learning Research (TMLR)</em>.</li>
-            <li>Yuxin Liu, Kaiming Wang, Chenguang Yang, Yulia Gel, and Yuzhou Chen. <span class="paper-title">TEN-DM: Topology-Enhanced Diffusion Model for Spatio-Temporal Event Prediction.</span> <em>International Conference on Learning Representations (ICLR)</em>.</li>
-            <li>Yuxin Liu, Sze-Kai Chan, Julian Chu, Yiming Zhang, Chenguang Yang, et al. <span class="paper-title">Multi-Modal Enhanced Graph Transfer Learning for Digital Finance Fraud Detection.</span> <em>The ACM Web Conference (WWW)</em>.</li>
-            <li>Javad M. Alizadeh, Guanjie Zheng, Chiu C. Tan, Yuzhou Chen, et al. <span class="paper-title">DreamKG: A KG-Augmented Conversational System for People Experiencing Homelessness.</span> <em>IEEE International Conference on Healthcare Informatics (ICHI)</em>.</li>
-          </ol>
-        </div>
-        <div class="publication-year">
-          <h3>2025</h3>
-          <ol start="12">
-            <li>Dong Jiao, Yuwei Shao, Xinyu Guo, Zhe Lin, Jieru Fei, Chenguang Yang, et al. <span class="paper-title">Pathological Complete Response Classification on HER2-Positive Breast Cancer Patients with Double-View Graph Contrastive Learning.</span> <em>IEEE/ACM International Conference on Connected Health (CHASE)</em>.</li>
-          </ol>
-        </div>
+      <div class="all-publications reveal" id="papers">
+        <div class="publications-toolbar"><div><p class="card-label">ALL PUBLICATIONS</p><p class="toolbar-note">Filter by research theme</p></div><div class="filter-group" role="group" aria-label="Filter publications"><button type="button" class="filter-button is-active" data-filter="all" aria-pressed="true">All <span>10</span></button><button type="button" class="filter-button" data-filter="topology" aria-pressed="false">Topology</button><button type="button" class="filter-button" data-filter="temporal" aria-pressed="false">Temporal</button><button type="button" class="filter-button" data-filter="multimodal" aria-pressed="false">Multimodal</button><button type="button" class="filter-button" data-filter="llm" aria-pressed="false">LLM</button></div></div>
+        <div class="publication-year"><h3>2026</h3><ol class="publication-list">
+          <li data-tags="topology temporal"><span class="venue">NeurIPS</span><div><strong>MCM-DM: Towards Better Spatio-Temporal Event Representation Learning via Discrete Morse Theory.</strong><p>Yuanheng Zhang, Jennifer Rozenblit, <b>Chenguang Yang</b>, Jaidev Goel, Yulia Gel, and Yuzhou Chen.</p></div></li>
+          <li data-tags="topology llm graph"><span class="venue">IEEE BigData</span><div><strong>Exploring Graph Granularity with LLMs: Can LLMs Improve Graph Quality Using Topological Data Analysis?</strong><p><b>Chenguang Yang</b>, Ethan Chan, Hank Sha, Steven Vu, Leonardo Guzman, Hao Li, Yulia Gel, Hao Jiang, and Yuzhou Chen.</p></div></li>
+          <li data-tags="topology graph"><span class="venue">IEEE BigData · MLBD</span><div><strong>TANGO-PDE: Topology-Aware Graph Neural Operator for One-Dimensional Partial Differential Equations.</strong><p><b>Chenguang Yang</b>, Yiwei Wang, Shujie Ma, and Yuzhou Chen.</p></div></li>
+          <li data-tags="multimodal healthcare"><span class="venue">IEEE BigData · Healthcare</span><div><strong>Reliable Multimodal Learning for Longitudinal Patient Modeling.</strong><p>Xinyue Wang, <b>Chenguang Yang</b>, Huanmei Wu, Thomas L. Martin, Yulia R. Gel, and Yuzhou Chen.</p></div></li>
+          <li data-tags="multimodal temporal"><span class="venue">ACM SIGSPATIAL</span><div><strong>Uncertainty-Aware Multi-modality Spatio-temporal Wildfire and Smoke Prediction.</strong><p>Yuanheng Zhang, <b>Chenguang Yang</b>, Nicholas LaHaye, Huikyo Lee, Yulia R. Gel, and Yuzhou Chen. Accepted Short Paper.</p></div></li>
+          <li data-tags="topology graph"><span class="venue">TMLR</span><div><strong>Topology-Guided Graph Pre-training and Prompt Learning on Directed Graphs.</strong><p>Peixin Liang, <b>Chenguang Yang</b>, Yuzhou He, Rong Pan, and Yuzhou Chen.</p></div></li>
+          <li data-tags="topology temporal"><span class="venue">ICLR</span><div><strong>TEN-DM: Topology-Enhanced Diffusion Model for Spatio-Temporal Event Prediction.</strong><p>Yuxin Liu, Kaiming Wang, <b>Chenguang Yang</b>, Yulia Gel, and Yuzhou Chen.</p></div></li>
+          <li data-tags="multimodal graph"><span class="venue">WWW</span><div><strong>Multi-Modal Enhanced Graph Transfer Learning for Digital Finance Fraud Detection.</strong><p>Yuxin Liu, Sze-Kai Chan, Julian Chu, Yiming Zhang, <b>Chenguang Yang</b>, et al.</p></div></li>
+          <li data-tags="llm graph healthcare"><span class="venue">ICHI</span><div><strong>DreamKG: A KG-Augmented Conversational System for People Experiencing Homelessness.</strong><p>Javad M. Alizadeh, Guanjie Zheng, Chiu C. Tan, Yuzhou Chen, et al.</p></div></li>
+        </ol></div>
+        <div class="publication-year"><h3>2025</h3><ol class="publication-list" start="10"><li data-tags="multimodal graph healthcare"><span class="venue">CHASE</span><div><strong>Pathological Complete Response Classification on HER2-Positive Breast Cancer Patients with Double-View Graph Contrastive Learning.</strong><p>Dong Jiao, Yuwei Shao, Xinyu Guo, Zhe Lin, Jieru Fei, <b>Chenguang Yang</b>, et al.</p></div></li></ol></div>
+      </div>
 
-        <h3 class="subheading">Working papers</h3>
-        <ol class="working-list">
-          <li>RIFT: Rectified Log-Intensity Flows for Temporal Point Processes. <span class="status">Under review.</span></li>
-          <li>Graph Representation via Elements of Discrete Morse and Cobordism Theories. <span class="status">Under review.</span></li>
-          <li>To Trim or Not to Trim: Compressing Large Language Models with Zigzag. <span class="status">Under review.</span></li>
-        </ol>
-      </section>
+      <div class="working-papers reveal"><div><p class="card-label">IN PROGRESS</p><h3>Working papers</h3></div><ul><li><span>RIFT: Rectified Log-Intensity Flows for Temporal Point Processes.</span><em>Under review</em></li><li><span>Graph Representation via Elements of Discrete Morse and Cobordism Theories.</span><em>Under review</em></li><li><span>To Trim or Not to Trim: Compressing Large Language Models with Zigzag.</span><em>Under review</em></li><li><span>WKGBot: Knowledge Graph-Driven Chatbot for Wildfire Risk Assessment.</span><em>Under review</em></li></ul></div>
+    </section>
 
-      <section id="presentation">
-        <h2>Presentation</h2>
-        <article class="presentation-item">
-          <div class="conference-mark" aria-hidden="true"><span>AI-CORE</span><small>ORNL · 2026</small></div>
-          <div>
-            <h3>Uncertainty-aware multimodality spatio-temporal wildfire and smoke prediction</h3>
-            <p><strong>6th Annual ORNL AI-CORE Workshop</strong></p>
-            <p>September 14–15, 2026 · Attendee</p>
-            <p>Poster presentation</p>
-          </div>
-        </article>
-        <article class="presentation-item">
-          <div class="conference-mark conference-mark-alt" aria-hidden="true"><span>EcoSta</span><small>Kyoto · 2026</small></div>
-          <div>
-            <h3>Multi-modal enhanced graph transfer learning for digital finance fraud detection</h3>
-            <p><strong>9th International Conference on Econometrics and Statistics (EcoSta 2026)</strong></p>
-            <p>Ryukoku University, Kyoto, Japan · August 10, 2026</p>
-            <p>Session A2062 · Presenting author</p>
-          </div>
-        </article>
-      </section>
-
-      <section id="service">
-        <h2>Academic service</h2>
-        <ul>
-          <li>Reviewer, <em>The Fifteenth International Conference on Learning Representations (ICLR)</em>, 2027.</li>
-          <li>Reviewer, <em>The Forty-First AAAI Conference on Artificial Intelligence (AAAI)</em>, 2027.</li>
-          <li>Reviewer, <em>Conference on Neural Information Processing Systems (NeurIPS)</em>, 2026.</li>
-          <li>Reviewer, <em>International Conference on Machine Learning (ICML)</em>, 2026.</li>
-          <li>Program Committee, <em>IEEE International Conference on Big Data</em>, 2026.</li>
-          <li>Reviewer, <em>The ACM Web Conference (WWW)</em>, 2025.</li>
-          <li>Journal Reviewer, <em>Environmental Data Science</em>, Cambridge University Press, 2025.</li>
-        </ul>
-      </section>
-
-      <section id="skills">
-        <h2>Technical skills</h2>
-        <p><strong>Programming:</strong> Python, C++, SQL, R, MATLAB, Java</p>
-        <p><strong>Machine learning:</strong> PyTorch, graph neural networks, large language models, diffusion models, temporal point processes</p>
-        <p><strong>Systems:</strong> Linux, Git, CI/CD, TCP/UDP, shared memory, middleware development</p>
-      </section>
-    </div>
+    <section class="section-shell" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading"><div><h2 id="journey-title">Academic journey</h2></div></div>
+      <div class="timeline reveal"><article><p class="timeline-type">EDUCATION · NOW</p><p class="timeline-date">2024–Present</p><h3>University of California, Riverside</h3><p>Ph.D. in Applied Statistics</p></article><article><p class="timeline-type">EDUCATION</p><p class="timeline-date">2021</p><h3>Syracuse University</h3><p>M.S. in Computer Engineering</p></article><article><p class="timeline-type">EDUCATION</p><p class="timeline-date">2018</p><h3>South China Agricultural University</h3><p>B.Eng. in Electronic Science</p></article></div>
+      <div class="presentation-block reveal"><div class="presentation-heading"><h3>Conference presentations</h3></div><div class="presentation-grid"><article><div><p class="presentation-venue">6th Annual ORNL AI-CORE Workshop · 2026</p><h4>Uncertainty-aware multimodality spatio-temporal wildfire and smoke prediction</h4><p>September 14–15, 2026 · Poster presentation</p></div></article><article><div><p class="presentation-venue">EcoSta 2026 · Kyoto, Japan</p><h4>Multi-modal enhanced graph transfer learning for digital finance fraud detection</h4><p>August 10, 2026 · Ryukoku University · Session A2062 · Presenting author</p></div></article></div></div>
+    </section>
   </main>
-
-  <footer class="site-footer"><p>© 2026 Chenguang Yang · University of California, Riverside</p></footer>
+  <footer class="site-footer"><div><strong>Chenguang Yang</strong><p>Topology, time, and intelligence.</p></div><a href="mailto:cyang314@ucr.edu">cyang314@ucr.edu</a><p>© 2026 · Updated December 2026</p></footer>
 </body>
 </html>
